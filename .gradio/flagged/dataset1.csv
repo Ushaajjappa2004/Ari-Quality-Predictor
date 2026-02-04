@@ -1,0 +1,14 @@
+City Name,Latitude,Longitude,Email Address,Air Quality Report,AQI Concentration Graph,timestamp
+Tumkur,0,0,ushamallpur46@gmail.com,"'
+CITY: Tumkur
+Latitude: 0
+Longitude: 0
+
+PM2.5: 2.19
+PM10: 8.88
+Ozone (O3): 39.52
+Sulphur Dioxide (SO₂): 0.13
+Nitrogen Dioxide (NO₂): 0.03
+
+Email alert sent if AQI is high.
+",.gradio\flagged\AQI Concentration Graph\0c4554ef254c828e284e\image.webp,2025-11-19 11:04:41.264307
